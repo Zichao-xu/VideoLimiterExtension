@@ -22,12 +22,25 @@
 
 ## 安装
 
-### 开发者模式加载
+### 方式一：下载 Release 加载（推荐）
 
-1. 在 Chrome 或 Dia 浏览器打开 `chrome://extensions`
-2. 开启 **Developer mode / 开发者模式**
-3. 点击 **Load unpacked / 加载已解压的扩展程序**
-4. 选择本文件夹
+1. 下载最新版本：[📦 VideoLimiterExtension.zip](https://github.com/Zichao-xu/VideoLimiterExtension/releases/latest/download/VideoLimiterExtension.zip)
+2. 解压到任意文件夹
+3. 在 Chrome 或 Dia 浏览器打开 `chrome://extensions`
+4. 开启 **Developer mode / 开发者模式**
+5. 点击 **Load unpacked / 加载已解压的扩展程序**
+6. 选择解压后的文件夹
+
+### 方式二：克隆源码加载
+
+```bash
+git clone https://github.com/Zichao-xu/VideoLimiterExtension.git
+cd VideoLimiterExtension
+```
+
+然后在 Chrome 中 `chrome://extensions` → 开启开发者模式 → Load unpacked → 选择本文件夹。
+
+> ⚠️ Chrome 不允许直接从网页一键安装未上架扩展商店（Web Store）的 .crx 文件，以上两步是目前最简安装方式。
 
 ## 文件结构
 
