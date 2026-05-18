@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video Limit</title>
+  <style>
+    body {
+      width: 240px;
+      margin: 0;
+      padding: 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #1f2328;
+      background: #fffefa;
+    }
+    .time {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 4px 0 8px;
+    }
+    .status {
+      font-size: 13px;
+      color: #5a5f66;
+      margin-bottom: 12px;
+    }
+    button {
+      width: 100%;
+      height: 34px;
+      border: 1px solid #c9c7bf;
+      border-radius: 7px;
+      background: #f3f1e9;
+      color: #1f2328;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div>Bilibili + YouTube，2 小时窗口已使用</div>
+  <div class="time" id="time">--:--</div>
+  <div class="status" id="status">读取中</div>
+  <button id="reset">重置计时</button>
+  <script src="popup.js"></script>
+</body>
+</html>

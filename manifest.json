@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "Video Rolling Limiter",
+  "version": "1.0.1",
+  "description": "Limit visible Bilibili and YouTube browsing to 1 hour in a rolling 2-hour window.",
+  "permissions": [
+    "alarms",
+    "declarativeNetRequest",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://bilibili.com/*",
+    "*://*.bilibili.com/*",
+    "*://b23.tv/*",
+    "*://*.b23.tv/*",
+    "*://bilibili.tv/*",
+    "*://*.bilibili.tv/*",
+    "*://youtube.com/*",
+    "*://*.youtube.com/*",
+    "*://youtu.be/*",
+    "*://*.youtu.be/*",
+    "*://youtube-nocookie.com/*",
+    "*://*.youtube-nocookie.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://bilibili.com/*",
+        "*://*.bilibili.com/*",
+        "*://b23.tv/*",
+        "*://*.b23.tv/*",
+        "*://bilibili.tv/*",
+        "*://*.bilibili.tv/*",
+        "*://youtube.com/*",
+        "*://*.youtube.com/*",
+        "*://youtu.be/*",
+        "*://*.youtu.be/*",
+        "*://youtube-nocookie.com/*",
+        "*://*.youtube-nocookie.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Video limit"
+  },
+  "declarative_net_request": {
+    "rule_resources": []
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "blocked.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
